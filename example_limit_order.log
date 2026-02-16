@@ -1,0 +1,24 @@
+2026-02-16 15:06:12 | trading_bot | INFO | setup_logging:56 | Logging initialized. Log file: logs\trading_bot_20260216.log
+2026-02-16 15:06:12 | trading_bot.client | INFO | __init__:32 | Initializing Binance Futures client...
+2026-02-16 15:06:13 | trading_bot.client | INFO | __init__:40 | Using Binance Futures Testnet: https://testnet.binancefuture.com
+2026-02-16 15:06:13 | trading_bot.client | INFO | _test_connectivity:62 | API connectivity test successful
+2026-02-16 15:06:13 | trading_bot.client | INFO | __init__:45 | Binance Futures client initialized successfully
+2026-02-16 15:06:13 | trading_bot.orders | INFO | __init__:27 | OrderManager initialized
+2026-02-16 15:06:13 | trading_bot.orders | INFO | place_limit_order:93 | Preparing LIMIT order: BUY 0.002 BTCUSDT @ 50000
+2026-02-16 15:06:13 | trading_bot.validators | INFO | validate_order:247 | Validating order parameters...
+2026-02-16 15:06:13 | trading_bot.validators | INFO | validate_order:256 | All order parameters validated successfully
+2026-02-16 15:06:13 | trading_bot.client | INFO | place_order:142 | Placing LIMIT BUY order for BTCUSDT
+2026-02-16 15:06:14 | trading_bot.client | INFO | place_order:171 | Order placed successfully. Order ID: 12310768037
+
+Successful LIMIT Order Placement on Binance Futures Testnet
+===========================================================
+Command: python cli.py limit BTCUSDT BUY 0.002 50000
+Order ID: 12310768037
+Symbol: BTCUSDT
+Side: BUY
+Type: LIMIT
+Quantity: 0.002
+Price: 50000.00
+Status: NEW
+Time in Force: GTC
+Result: ✓ Order placed successfully!

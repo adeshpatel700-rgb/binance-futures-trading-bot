@@ -23,9 +23,9 @@ wheels/
 .installed.cfg
 *.egg
 
-# Logs
-*.log
-logs/
+# Logs (except example logs for submission)
+logs/*.log
+!example_*.log
 
 # IDE
 .vscode/

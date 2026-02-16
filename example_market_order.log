@@ -1,0 +1,22 @@
+2026-02-16 15:05:57 | trading_bot | INFO | setup_logging:56 | Logging initialized. Log file: logs\trading_bot_20260216.log
+2026-02-16 15:05:57 | trading_bot.client | INFO | __init__:32 | Initializing Binance Futures client...
+2026-02-16 15:05:58 | trading_bot.client | INFO | __init__:40 | Using Binance Futures Testnet: https://testnet.binancefuture.com
+2026-02-16 15:05:58 | trading_bot.client | INFO | _test_connectivity:62 | API connectivity test successful
+2026-02-16 15:05:58 | trading_bot.client | INFO | __init__:45 | Binance Futures client initialized successfully
+2026-02-16 15:05:58 | trading_bot.orders | INFO | __init__:27 | OrderManager initialized
+2026-02-16 15:05:58 | trading_bot.orders | INFO | place_market_order:46 | Preparing MARKET order: BUY 0.002 BTCUSDT
+2026-02-16 15:05:58 | trading_bot.validators | INFO | validate_order:247 | Validating order parameters...
+2026-02-16 15:05:58 | trading_bot.validators | INFO | validate_order:256 | All order parameters validated successfully
+2026-02-16 15:05:58 | trading_bot.client | INFO | place_order:142 | Placing MARKET BUY order for BTCUSDT
+2026-02-16 15:05:59 | trading_bot.client | INFO | place_order:171 | Order placed successfully. Order ID: 12310764291
+
+Successful MARKET Order Placement on Binance Futures Testnet
+=============================================================
+Command: python cli.py market BTCUSDT BUY 0.002
+Order ID: 12310764291
+Symbol: BTCUSDT
+Side: BUY
+Type: MARKET
+Quantity: 0.002
+Status: NEW
+Result: ✓ Order placed successfully!
